@@ -7,10 +7,10 @@ Experience
 - Creative Coder, Server Administrator, Wizardry Enjoyer
 
 ## Currently Exploring:
-# Homelab
+#### Homelab
 Restructuring Homelab for better backups, security, and practices. Including auto deployment of docker stacks through git, better containerization practices and maintenance, plus integrating a few services and a new server for backups and maintenance.
 
-# Dev
+#### Dev
 Expanded the 'daily scroll' idea so that I may actually stop using my phone first thing in the morning. Finding ways to integrate new data sources into this, while improving the automation so I'm less and less reliant on screens.
 
 <picture>
